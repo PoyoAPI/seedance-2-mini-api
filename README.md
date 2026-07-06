@@ -9,7 +9,7 @@ Focused server-side examples for building lower-cost Seedance 2.0 Mini video dra
 
 Seedance 2.0 Mini is useful when you need fast video direction tests, lower-cost batch drafts, and practical text-to-video or reference-guided workflows before choosing what to polish.
 
-[Model Page](https://poyo.ai/models/seedance-2-mini) | [Docs](https://docs.poyo.ai/api-manual/video-series/seedance-2-mini) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/seedance-2-mini) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/video-series/seedance-2-mini) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
